@@ -1,0 +1,8 @@
+config.php
+.env
+uploads/
+*.sql
+*.zip
+*.log
+seed.php
+preparar_actividades.php
